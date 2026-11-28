@@ -58,6 +58,15 @@
   .gift-item canvas { width: 37px; height: 49px; }
 }
 
+@media (max-width: 650px), (pointer: coarse) and (max-width: 950px) {
+  .hero h1 > span {
+    font-size: clamp(1.7rem, 12.2vw, 4.9rem);
+    font-kerning: none;
+    letter-spacing: .10em;
+    white-space: nowrap;
+  }
+}
+
 .stage > canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .stage > canvas:focus-visible { outline-offset: -3px; }
 .flap-button, .ready-touch { display: none; }
